@@ -1,0 +1,72 @@
+.div1 {
+  background: blue; /*mau nen*/
+  border: 2px solid greenyellow;
+  border-radius: 10px; /*bo viền*/
+  /* cấu trúc border: độ dày(px) kiểu màu viền (có thể tách riêng)
+  các kiểu viền 
+  +solid: nét liền 
+  +dashed: nét đứt
+  +dotted: chấm chấm
+  +double: viền đôi 
+  +none: không viền 
+  */
+}
+.div1 .text1 {
+  color: rgb(238, 24, 9); /*màu sắc của text*/
+}
+.div2 .table1 {
+  border-collapse: separate;
+  /* collapse: gộp viền 
+    separate: mặc định*/
+  border-spacing: 5px; /* độ rộng giữa các viền */
+  bottom: 50px;
+}
+.div3 .button1 {
+  cursor: move;
+  /* 
+  default : mặc định
+  pointer: bàn tay
+  text: kiểu nhập text
+  not-allowed: không cho click 
+  move: di chuyển
+  */
+  float: none; /*đẩy phần tử sang trái hoặc phải*/
+  /*height: 50px;  thiết lập chiều cao 
+  width: 100px;  thiết lập chiều rộng */
+  border: 2px solid red;
+  outline: 2px solid greenyellow; /* gần giống border, nhưng nó bao trọn cả border, không ảnh hưởng tới layout */
+  visibility: visible; /* ẩn hiện phần tử 
+    visible: hiện
+    hidden: ẩn, nhưng vần chiếm chỗ, không ảnh hưởng tới layout
+*/
+}
+
+.button1::after {
+  content: "->"; /*chèn thêm nội dung */
+}
+
+.div4 p {
+  /*direction: ltr; xác định hướng của văn bản*/
+  display: inline-block;
+  /*
+  none: ẩn thành phần, không chiếm chỗ, thay đổi layout
+  inline: nằm trong một dòng, không set width, hight 
+  block: xuống dòng, set width, hight được 
+  inline-block: nằm trên 1 dòng, set width, height được
+  */
+  /*line-height: 1.5; thiết lập chiều cao giữa các dòng 
+  */
+}
+.div5 .list1 {
+  list-style: upper-roman;
+  /*
+  list-style: disc;   chấm tròn đặc (mặc định)
+  list-style: circle; tròn rỗng 
+  list-style: square; hình vuông
+  list-style: none; bỏ dấu 
+  list-style: decimal; 1, 2, 3
+  list-style: lower-alpha;a, b, c
+  list-style: upper-alpha; A, B, C
+  list-style: lower-roman; i, ii, iii
+  list-style: upper-roman; I, II, III */
+}
