@@ -140,3 +140,71 @@ a:visited {
   /*dùng đẻ chèn nội dung ảo vào sau phần tử*/
   content: "😉";
 }
+
+.div1 p {
+  background-image: url(negative_emoticon_icon_1561.png);
+  /*ảnh nền
+
+  /*font-size: 20px;
+  cỡ chữ 
+
+  /*text-transform: capitalize;
+  chuyển đổi kiểu chữ 
+
+  /*font-style: oblique;
+  kiểu chữ
+  normal: mặc định;
+  italic: in nghiêng
+  oblique: nghiêng giả lập(trình duyệt tự nghiêng)
+  oblique 10deg: nghiêng theo góc cụ thể
+
+  font-variant: normal;
+  thiết lập tất cả các biến thể phông chữ cho một phông chữ
+   
+   font-weight: bold;
+   độ đậm font chữ 
+   */
+
+  background-repeat: round;
+  /*cách lập lại hình nền
+  repeat; lập lại cả ngang và dọc
+  no-repeat: không lập lại
+  repeat-x lặp theo chiều ngang 
+  repeat-Y: lặp theo chièu dọc
+  round: ảnh sẽ co giãn để vừa nền */
+
+  background-color: aqua;
+  /*màu nền*/
+}
+
+.div6 {
+  /*display: inline-block;
+  vertical-align: middle;
+  dùng để căn chỉnh dọc
+  baseline: mặc định 
+  top: căn lên trên
+  middle: căn giữa 
+  bottom: căn xuống dưới 
+  */
+}
+
+#div2 input {
+  /*box-sizing: content-box;
+  /*dùng để xác định cách tính kích thước (width, height) của phần tử
+
+  margin: 10px 20px 30px 40px;
+  dùng để tạo khoảng cách bên ngoài*/
+}
+
+.container {
+  display: flex;
+  flex-wrap: nowrap;
+  /*dùng để quy định các phần tử con có xuống dòng hay không khi bị tràn*/
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+  background: lightblue;
+  margin: 5px;
+}
