@@ -1,0 +1,142 @@
+* {
+  /* chọn tất cả*/
+}
+
+.div1 {
+  /*chọn theo class*/
+}
+
+#div2 {
+  /* chọn theo id
+  background-color: aqua;*/
+}
+
+p {
+  /* chọn theo thẻ tên
+  color: aqua;*/
+}
+
+h1,
+h2,
+p {
+  /*chọn theo nhóm
+    color: aqua;*/
+}
+
+h1 + p {
+  /* chọn phần tử đứng sau */
+  color: aqua;
+}
+
+h2 ~ p {
+  /* chọn phần tử cùng cấp phía sau thẻ h2
+    color: aqua;*/
+}
+
+input[type="text"] {
+  /*chọn theo thuộc tính
+  border-radius: 10px;*/
+}
+
+.div5 p {
+  /* chọn tất cả các thẻ con trong div
+    color: aqua;*/
+}
+
+#button1:hover {
+  /*hiệu ứng khi rê chuột vào*/
+  color: white;
+  border-radius: 20px;
+}
+
+#button2:active {
+  /* đổi hiệu ứng khi click */
+  border-radius: 20px;
+}
+
+#text1:focus {
+  /* đổi hiệu ứng khi nhập(input)*/
+  border-radius: 20px;
+}
+.div3:link {
+  /* chọn các thẻ link trong class và chưa click
+  chỉ áp dụng với các thẻ a có thuộc tính href */
+  color: aqua;
+}
+
+a {
+  /*color: black;*/
+  text-decoration: none;
+}
+
+a:visited {
+  color: white;
+}
+
+.div4 input:checked {
+  /*chỉ áp dụng với checkbox, radio 
+    đổi hiệu ứng khi tích chọn */
+  width: 50px;
+  height: 20px;
+}
+
+.div4 input:disabled {
+  /*chọn các input đang bị vô hiệu hóa
+    chỉ áp dụng với input, button, select, textarea */
+  width: 50px;
+  height: 50px;
+}
+
+.div4 input:enabled {
+  /*dùng để chọn các input đang hoạt đông*/
+}
+
+.div5 p::first-line {
+  /*chọn dòng đầu tiên trong <p>
+  color: aqua;*/
+}
+
+.div5 p::first-letter {
+  /*chọn chữ cái đầu tiên trong <p> 
+  color: aqua;*/
+}
+
+.div5 p:first-child {
+  /* chọn p con đầu tiên 
+    nhưng đoạn <p> này phải là phần tử đầu tiên
+  color: aqua;*/
+}
+.div5 p:first-of-type {
+  /* chọn phần tử p con đầu tiên
+    nhưng p không cần đứng đâu tiên
+    color: aqua;*/
+}
+
+.div5 p:last-child {
+  /* chọn đoạn p cuối cùng(nhưng phải là đoạn <p> đúng cuối */
+  color: aqua;
+}
+
+.div5 p:nth-child(3) {
+  /* chọn thẻ <p> ở vị trí thứ n 
+  lưu ý: vị trí n là vị trí phần tử, 
+  chỉ thay đổi khi vị trí n là <p>*/
+  color: aqua;
+}
+
+.div4 p:empty {
+  /*dùng để chọn các thẻ <p> không có nội dung bên trong(empty)*/
+  background: aqua;
+  height: 100px;
+  border-radius: 50px;
+}
+
+.div3 a::before {
+  /* dùng để chèn nội dung ảo vào trước phần tử*/
+  content: "😄😄 ";
+}
+
+.div3 a::after {
+  /*dùng đẻ chèn nội dung ảo vào sau phần tử*/
+  content: "😉";
+}
