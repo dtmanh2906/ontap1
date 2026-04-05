@@ -1,0 +1,110 @@
+* {
+  font-family: Arial; /*font chữ arial*/
+}
+
+.header {
+  margin: auto;
+  border: 1px solid #ccc;
+  background-color: white;
+}
+
+.header img {
+  width: 100%;
+}
+
+.header nav {
+  border: 1px solid #ccc;
+  background: #f3c1a4;
+  padding: 10px;
+}
+
+.header a {
+  margin-right: 20px;
+  text-decoration: none;
+  color: red;
+  font-weight: bold;
+}
+
+main {
+  display: flex;
+}
+
+.danh_muc {
+  width: 25%;
+  background: #f9f9f9;
+  padding: 10px;
+}
+
+.danh_muc h3 {
+  background: orange;
+  color: white;
+  padding: 5px;
+  margin-top: 10px;
+}
+.danh_muc ul {
+  list-style: none;
+  padding: 8px;
+}
+
+.danh_muc li {
+  padding: 8px;
+  border: 1px solid #ddd;
+}
+
+.lua_chon_san_pham {
+  display: flex;
+  flex-direction: column;
+}
+
+.lua_chon_san_pham label,
+.lua_chon_san_pham select,
+.lua_chon_san_pham button {
+  width: 100%;
+  margin: 5px 0;
+  padding: 5px;
+}
+.product {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.san_pham {
+  display: flex;
+  border-bottom: 1px solid #ccc;
+}
+
+.san_pham img {
+  width: 45%;
+}
+
+.san_pham div {
+  margin-left: 15px;
+}
+
+.san_pham_moi {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.item {
+  text-align: center;
+  width: 23%;
+}
+
+.item img {
+  width: 100%;
+}
+
+.item span {
+  color: red;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  border-top: 1px solid #ccc;
+  font-size: 14px;
+}
