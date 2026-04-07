@@ -1,0 +1,135 @@
+* {
+  font-family: Arial;
+  box-sizing: border-box;
+}
+
+.header img {
+  width: 100%;
+  height: auto;
+}
+
+.header nav {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.header a {
+  text-decoration: none;
+  margin: 10px;
+  font-weight: bold;
+}
+
+.header a:hover {
+  color: red;
+}
+
+/* MAIN LAYOUT */
+main {
+  display: flex;
+  gap: 20px;
+  padding: 10px;
+}
+
+.danh_muc {
+  width: 25%;
+}
+
+.danh_muc h3 {
+  background: blue;
+  color: white;
+  padding: 8px;
+  margin: 0;
+}
+
+.danh_muc ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.danh_muc li {
+  border: 1px solid #ccc;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.danh_muc li:hover {
+  background: #f2f2f2;
+}
+
+.danh_muc input {
+  width: 100%;
+  padding: 5px;
+  margin-top: 10px;
+}
+
+.danh_muc button {
+  margin-top: 10px;
+  padding: 6px 10px;
+  background: white;
+  color: blue;
+  font-weight: bold;
+}
+
+.san_pham {
+  width: 75%;
+}
+
+.chi_tiet {
+  display: flex;
+  gap: 20px;
+  border: 1px solid #ccc;
+  padding: 15px;
+  background: #fafafa;
+}
+
+.chi_tiet img {
+  width: 40%;
+}
+
+.san_pham_chinh {
+  width: 60%;
+}
+
+.ban_chay h3 {
+  color: blue;
+}
+
+.san_pham_ban_chay {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.item {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+  background: white;
+  transition: 0.3s;
+}
+
+.item:hover {
+  transform: scale(1.5);
+}
+
+.item img {
+  width: 100%;
+}
+
+.item span {
+  color: red;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  border-top: 1px solid #ccc;
+  margin-top: 20px;
+}
+
+footer a {
+  text-decoration: none;
+  padding: 10px;
+}

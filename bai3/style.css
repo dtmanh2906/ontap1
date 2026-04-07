@@ -1,0 +1,131 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+.header {
+  background: black;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: orange;
+}
+
+nav {
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+main {
+  background: #eee;
+  padding: 20px;
+}
+
+.thong_tin {
+  display: flex;
+}
+
+.danh_muc {
+  width: 25%;
+}
+
+.danh_muc h4 {
+  margin-top: 20px;
+}
+
+.danh_muc p {
+  margin: 8px 0;
+}
+
+.cac_khoa_hoc {
+  flex: 1;
+  margin-left: 20px;
+}
+
+.tabs {
+  margin-bottom: 20px;
+}
+
+.tabs button {
+  padding: 8px 15px;
+  border: none;
+  background: #ddd;
+  margin-right: 10px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.the {
+  display: flex;
+  gap: 20px;
+}
+
+.the div {
+  background: white;
+  padding: 15px;
+  width: 250px;
+  border-radius: 5px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.the img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+}
+
+.the h3 {
+  margin: 10px 0;
+}
+
+.the p {
+  font-size: 14px;
+}
+
+.the button {
+  background: deeppink;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+.footer {
+  background: black;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+}
+
+.footer div {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer a {
+  text-decoration: none;
+  color: white;
+  margin: 5px 0;
+}
