@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Test typeof</title>
+
+    <script type="text/javascript">
+      function myfunction(txt) {
+        alert(txt);
+      }
+    </script>
+  </head>
+  <body>
+    <h2>mở f12 vào console để xem kết quả</h2>
+    <form>
+      <input
+        type="button"
+        onclick="myfunction('Hello')"
+        value="Call function "
+      />
+    </form>
+    kieu chu thuong <br />
+    <tt>kieu chu tt</tt>
+    <script>
+      var a = 4;
+      var b = "Hello";
+      var c = true;
+      var d = { name: "Manh" };
+      var e = [1, 2, 3];
+      var f = function () {};
+      var g;
+      var h = null;
+
+      console.log("a:", typeof a); // number
+      console.log("b:", typeof b); // string
+      console.log("c:", typeof c); // boolean
+      console.log("d:", typeof d); // object
+      console.log("e:", typeof e); // object (array cũng là object)
+      console.log("f:", typeof f); // function
+      console.log("g:", typeof g); // undefined
+      console.log("h:", typeof h); // object (điểm đặc biệt)
+
+      let dk = a >= 5 ? "qua mon" : "hoc lai";
+      console.log(dk);
+
+      //   var diem = prompt("Nhập điểm của bạn:");
+      //   if (diem >= 9) {
+      //     console.log("xuat sac");
+      //   } else if (diem >= 7) {
+      //     console.log("kha");
+      //   } else if (diem >= 5) {
+      //     console.log("trung binh");
+      //   } else {
+      //     console.log("yeu");
+      //   }
+
+      //   var thang = parseInt(prompt("Nhập tháng: "));
+
+      //   switch (thang) {
+      //     case 1:
+      //     case 3:
+      //     case 5:
+      //     case 7:
+      //     case 8:
+      //     case 10:
+      //     case 12:
+      //       console.log("Tháng có 31 ngày");
+      //       break;
+
+      //     case 4:
+      //     case 6:
+      //     case 9:
+      //     case 11:
+      //       console.log("Tháng có 30 ngày");
+      //       break;
+
+      //     case 2:
+      //       console.log("Tháng có 28 hoặc 29 ngày");
+      //       break;
+
+      //     default:
+      //       console.log("Tháng không hợp lệ");
+      //   }
+
+      //mang
+      var myarray = new Array();
+      myarray[0] = "Jonh";
+      myarray[1] = 1;
+      myarray[2] = "bob";
+
+      console.log(myarray);
+
+      var myarray1 = myarray.concat("sue");
+
+      let arr = ["a", "b", "c", "b"];
+
+      console.log("vi tri cua phan tu: " + arr.indexOf("b"));
+
+      var arr1 = arr.pop();
+      console.log(arr);
+      console.log(arr1);
+
+      var arr2 = arr.push("d");
+      console.log(arr);
+      console.log(arr2);
+
+      console.log(myarray1);
+
+      arr.reverse();
+      console.log(arr);
+
+      var mang_2_chieu = [
+        [1, 2, 3],
+        [4, 5, 6],
+        [7, 8, 9],
+      ];
+      console.log(mang_2_chieu);
+
+      let i = 0;
+      while (i < 5) {
+        console.log(i);
+        i++;
+      }
+
+      do {
+        console.log(i);
+        i++;
+      } while (i < 5);
+
+      var txt = "hello world";
+      document.write(
+        "<p>" +
+          txt.link(
+            "https://www.youtube.com/watch?v=fh0XRcB81Yk&list=RD6hNenqz0ISA&index=4",
+          ) +
+          "</p>",
+      );
+      document.write("<p>" + txt.strike() + "</p>");
+
+      var result = txt.concat(" !");
+      document.write("<p>" + result + "</p>");
+
+      var date = new Date();
+      document.write(date + "<br/>");
+
+      var date1 = new Date(2026, 6, 24);
+      document.write(date1 + "<br/>");
+
+      document.write(date1.getDay() + "<br/>");
+
+      date1.setDate(15);
+      document.write(date1 + "<br/>");
+
+      var math = 1;
+      document.write(Math.acos(math));
+    </script>
+  </body>
+</html>
